@@ -126,8 +126,6 @@ plt.show()
 
 ![image](https://github.com/user-attachments/assets/00ea77ea-8e44-4a29-89bc-3c910959bae5)
 
-<img width="575" height="351" alt="image" src="https://github.com/user-attachments/assets/3e426645-d18c-4945-b5c1-cebb97a86c0c" />
-
 ### FACE DETECTION :
 
 ![image](https://github.com/user-attachments/assets/30d19b40-2f43-4988-bf6f-6d67113ac6cd)
